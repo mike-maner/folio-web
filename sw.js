@@ -1,10 +1,10 @@
-const cache = "folio-1798206532862";
+const cache = "folio-1798209761616";
 self.oninstall = (e) =>
   e.waitUntil(
     caches
       .open(cache)
       .then((c) =>
-        c.addAll(["./","./app.webmanifest","./bread.jpg","./icon.png","./icon.svg","./index.html","./lake.jpg","./small.png","./studio.jpg","./assets/ai-C8mzfvb5.js","./assets/index-CVWs6In_.css","./assets/index-CzjvqUcz.js","./assets/inter-cyrillic-ext-wght-normal-msQlbvh4.woff2","./assets/inter-cyrillic-wght-normal-2agz58b6.woff2","./assets/inter-greek-ext-wght-normal-B3KD7d9_.woff2","./assets/inter-greek-wght-normal-Cya7PFu9.woff2","./assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./assets/inter-vietnamese-wght-normal-DhWuCktV.woff2","./assets/rolldown-runtime-B30gkyIX.js"].map((path) => new Request(path, { cache: "reload" }))),
+        c.addAll(["./","./app.webmanifest","./bread.jpg","./icon.png","./icon.svg","./index.html","./lake.jpg","./small.png","./studio.jpg","./assets/ai-C8mzfvb5.js","./assets/index--JfuekSR.js","./assets/index-DNm39oTj.css","./assets/inter-cyrillic-ext-wght-normal-msQlbvh4.woff2","./assets/inter-cyrillic-wght-normal-2agz58b6.woff2","./assets/inter-greek-ext-wght-normal-B3KD7d9_.woff2","./assets/inter-greek-wght-normal-Cya7PFu9.woff2","./assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./assets/inter-vietnamese-wght-normal-DhWuCktV.woff2","./assets/rolldown-runtime-B30gkyIX.js"].map((path) => new Request(path, { cache: "reload" }))),
       )
       .then(() => self.skipWaiting()),
   );
