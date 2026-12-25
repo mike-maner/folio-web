@@ -1,10 +1,10 @@
-const cache = "folio-1798228528569";
+const cache = "folio-1798232730609";
 self.oninstall = (e) =>
   e.waitUntil(
     caches
       .open(cache)
       .then((c) =>
-        c.addAll(["./","./android-version.json","./app.webmanifest","./bread.jpg","./icon.png","./icon.svg","./index.html","./lake.jpg","./small.png","./studio.jpg","./assets/ai-CDKnDOVk.js","./assets/index-BQv0clXx.js","./assets/index-CDad23T4.css","./assets/inter-cyrillic-ext-wght-normal-msQlbvh4.woff2","./assets/inter-cyrillic-wght-normal-2agz58b6.woff2","./assets/inter-greek-ext-wght-normal-B3KD7d9_.woff2","./assets/inter-greek-wght-normal-Cya7PFu9.woff2","./assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./assets/inter-vietnamese-wght-normal-DhWuCktV.woff2","./assets/rolldown-runtime-DUjHZjTj.js","./assets/src-Ddbt2wQ4.js","./ocr/eng.traineddata.gz","./ocr/tesseract-core-lstm.wasm.js","./ocr/worker.min.js"].map((path) => new Request(path, { cache: "reload" }))),
+        c.addAll(["./","./android-version.json","./app.webmanifest","./bread.jpg","./icon.png","./icon.svg","./index.html","./lake.jpg","./small.png","./studio.jpg","./assets/ai-CDKnDOVk.js","./assets/index-Bli8eyFh.js","./assets/index-CDad23T4.css","./assets/inter-cyrillic-ext-wght-normal-msQlbvh4.woff2","./assets/inter-cyrillic-wght-normal-2agz58b6.woff2","./assets/inter-greek-ext-wght-normal-B3KD7d9_.woff2","./assets/inter-greek-wght-normal-Cya7PFu9.woff2","./assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./assets/inter-vietnamese-wght-normal-DhWuCktV.woff2","./assets/rolldown-runtime-DUjHZjTj.js","./assets/src-Ddbt2wQ4.js","./ocr/eng.traineddata.gz","./ocr/tesseract-core-lstm.wasm.js","./ocr/worker.min.js"].map((path) => new Request(path, { cache: "reload" }))),
       )
       .then(() => self.skipWaiting()),
   );
